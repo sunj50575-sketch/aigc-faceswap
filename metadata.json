@@ -1,0 +1,6 @@
+{
+  "name": "AIGC 智能视频换脸工坊",
+  "description": "一个高精度的视频人脸替换与边缘平滑混合工坊，支持视频上传、人脸素材生成/上传、智能关键帧插值追踪、柔和边缘羽化及实时色彩融合。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

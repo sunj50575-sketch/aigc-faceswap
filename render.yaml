@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: aigc-faceswap
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: AIGC_API_URL
+        sync: false
+      - key: REQ_FROM
+        sync: false
+      - key: HOST_URL
+        sync: false
